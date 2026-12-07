@@ -10,7 +10,7 @@
 ### Архитектура
 <img width="404" height="553" alt="capture_20261207205442316" src="https://github.com/user-attachments/assets/49dfade7-997c-4336-85fc-ff139e98c3f5" />
 
-#### 🧑‍🎓 Работала с массивами, со словарем, классом, использовала сериализацию/десериализацию в формате json, а также работа с готовой библиотекой NewtonsoftJson.
+#### 🧑‍🎓 Работала с массивами, классом.
 
 ## Игра
 <img width="1043" height="880" alt="ShareX_Y5Y9AFkAkU" src="https://github.com/user-attachments/assets/15826be0-64c0-48d0-a27f-a6244e65d8cf" />
